@@ -12,6 +12,8 @@
 
 Mnemos gives an AI agent a sense of being someone who persists.
 
+This checkout is Ryokushen's fork. GitHub Actions workflows were removed on 17 November 2026. What this fork can do: [FEATURES.md](FEATURES.md). Fork notes: [CHANGELOG.md](CHANGELOG.md).
+
 Your agent has met you hundreds of times. It has never met you twice. You
 correct it, and it understands at once, and tomorrow you correct it again. It
 isn't stubborn. It's new.

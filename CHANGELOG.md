@@ -1,5 +1,11 @@
 # Changelog
 
+## Fork notes
+
+### 2026-11-17
+
+- Remove GitHub Actions workflows from this fork. Checks run locally. What this fork can do: [FEATURES.md](FEATURES.md).
+
 ## Unreleased
 
 ### Hermes: many conversations at once
